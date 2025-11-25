@@ -1,0 +1,24 @@
+# 构建产物和临时文件
+/dist
+/build
+/out
+/temp
+*.log
+*.tmp
+*.bak
+
+# 依赖管理
+/node_modules
+/.venv  # Python 虚拟环境 (根据全局指令)
+
+# IDE 和操作系统文件
+.idea/  # JetBrains IDEs
+.vscode/ # VS Code 配置
+*.swp
+*~
+.DS_Store
+
+# Claude Code / 规范工作流 / 调试
+logs/  # 日志目录 (根据全局指令)
+.spec-workflow/ # 规范工作流目录
+
